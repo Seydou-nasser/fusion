@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Fusion Copy",
+    "slug": "fusion",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.supertech.fusioncopy",
+      "permissions": [
+        "CAMERA",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Scanner les QR codes et codes-barres"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e469b74a-52be-44d1-a5b4-9090dece2937"
+      }
+    },
+    "owner": "monarque"
+  }
+}
