@@ -3,6 +3,9 @@
     "name": "Fusion Copy",
     "slug": "fusion",
     "version": "1.0.0",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
     "android": {
       "package": "com.supertech.fusioncopy",
       "permissions": [
